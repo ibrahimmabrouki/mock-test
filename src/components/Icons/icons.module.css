@@ -1,0 +1,66 @@
+.icons_wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.icon_button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 1px solid #e2e2e2;
+  background: #ffffff;
+  cursor: pointer;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.icon_button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+}
+
+.icon_button:active {
+  transform: translateY(-1px);
+}
+
+.icon {
+  width: 22px;
+  height: 22px;
+}
+
+/* brand-colored icons */
+.facebook .icon {
+  color: #1877f2;
+}
+
+.linkedin .icon {
+  color: #0a66c2;
+}
+
+.twitter .icon {
+  color: #000000;
+}
+
+/* brand-colored hover borders */
+.google:hover {
+  border-color: #ea4335;
+}
+
+.facebook:hover {
+  border-color: #1877f2;
+}
+
+.linkedin:hover {
+  border-color: #0a66c2;
+}
+
+.twitter:hover {
+  border-color: #000000;
+}

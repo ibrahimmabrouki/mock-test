@@ -17,8 +17,8 @@ function App() {
       sometime in case of authenitcation token it we need to implement a method that refreshs the access token incase it was expired and in case the refersh token is also expired i need to redirect the user to the login page to load the user data
       but for the sake of testing i will do it this way */}
       <Routes>
-        <Route path="/" element={<Login />} />
         <Route path="/home" element={<HomePage />} />
+        <Route path="login" element={<Login />} />
       </Routes>
     </>
   )
